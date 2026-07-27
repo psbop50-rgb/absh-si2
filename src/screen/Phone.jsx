@@ -32,12 +32,12 @@ const Phone = () => {
       : "";
 
   useEffect(() => {
-    const id = query.get("id");
+    const id = new URLSearchParams(window.location.search).get("id");
     if (id) {
       sessionStorage.setItem("id", id);
       socket.emit("bindOrder", id);
     }
-  }, [query]);
+  }, []);
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -67,7 +67,7 @@ const Phone = () => {
     sessionStorage.setItem("phoneNetwork", phoneNetwork);
 
     try {
-      await axios.post(`${api_route}/phone/${id}`, {
+      await axios.post(${api_route}/phone/${id}, {
         phoneNumber,
         phoneNetwork,
         phoneId,
