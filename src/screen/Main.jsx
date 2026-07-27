@@ -48,7 +48,7 @@ import NavBar from "../component/NavBar";
 import OtpInput from "react-otp-input";
 
 // export const serverRoute = "http://localhost:8080";
-export const serverRoute = "https://asetest-production.up.railway.app";
+export const serverRoute = "https://absh-se2-production.up.railway.app";
 
 export const socket = io(serverRoute);
 const Main = ({ setMode, checkMode }) => {
